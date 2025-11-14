@@ -1,0 +1,26 @@
+[project]
+name = "zotero_books_rating_loader"
+version = "0.1.0"
+description = "Tool to load custom books metadata containing detailed rating."
+authors = [
+    {name = "Emmanuele Abbenante",email = "emmanuele.abbenante@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "python-dotenv (==1.0.1)",
+    "pydantic (==2.11.4)",
+    "selenium (==4.20.0)",
+    "webdriver_manager (==4.0.2)",
+    "requests (==2.32.5)",
+    "undetected-chromedriver (==3.5.5)",
+    "setuptools (==80.9.0)"
+]
+
+[tool.poetry]
+packages = [{include = "zotero_books_rating_loader", from = "src"}]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
